@@ -1,0 +1,19 @@
+#include <cstdlib>
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+	cout << "--------Сумматор чисел--------" << endl;
+	int a;
+	a = 1;
+	int b;
+	b = 0;
+	while (a != 0) {
+		cout << "Введите число: " << endl;
+		cin >> a;
+		b = b + a;
+		system("cls");
+	}
+	cout << "Сумма: " << b << endl;
+}
